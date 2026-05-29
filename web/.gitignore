@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Generated audio (do not commit user-generated files)
+generated-audio/*
+!generated-audio/.gitkeep
+
+# Voice models are large binaries — keep them out of git.
+# Re-download with: python -m piper.download_voices <voice> --data-dir piper-models
+piper-models/*.onnx
+piper-models/*.onnx.json
+
+# Env / misc
+.env*.local
+*.log
+.DS_Store
